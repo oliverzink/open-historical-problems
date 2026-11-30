@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+._*
+
+# Editor / temporary files
+*~
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Python / scratch
+__pycache__/
+*.py[cod]
+.venv/
