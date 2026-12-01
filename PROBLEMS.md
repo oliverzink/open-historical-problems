@@ -1,6 +1,6 @@
 # Open Historical Problems — Master Index
 
-**106 problems** (3200 BCE – 1990 CE) &nbsp;·&nbsp; **[13 Solved](#solved-problems-13)** &nbsp;·&nbsp; **[6 In Progress](#in-progress--partially-narrowed-6)** &nbsp;·&nbsp; **[27 Classic Grand Challenges](#classic-grand-challenges-27)** &nbsp;·&nbsp; **[55 Open Archival Problems](#open-archival-problems--digitized--tractable-55)** &nbsp;·&nbsp; **[5 Browser / Gated](#open-archival-problems--browser--gated-access-5)**
+**105 problems** (3200 BCE – 1990 CE) &nbsp;·&nbsp; **[13 Solved](#solved-problems-13)** &nbsp;·&nbsp; **[6 In Progress](#in-progress--partially-narrowed-6)** &nbsp;·&nbsp; **[27 Classic Grand Challenges](#classic-grand-challenges-27)** &nbsp;·&nbsp; **[54 Open Archival Problems](#open-archival-problems--digitized--tractable-54)** &nbsp;·&nbsp; **[5 Browser / Gated](#open-archival-problems--browser--gated-access-5)**
 
 Every problem is ranked by **Historical Importance / Impact** (`5/5` highest):
 - **`5/5 — Major`**: Undeciphered ancient scripts, royal/national diplomacy, major turning points, or famous unsolved historical identities.
@@ -11,7 +11,7 @@ Every problem is ranked by **Historical Importance / Impact** (`5/5` highest):
 ## By Category
 
 - **Maritime Journal** — 21 total (3 solved, 18 open/in progress)
-- **Historical Cipher** — 19 total (1 solved, 18 open/in progress)
+- **Historical Cipher** — 18 total (1 solved, 17 open/in progress)
 - **Personal Diary** — 18 total (5 solved, 13 open/in progress)
 - **Undeciphered Script** — 10 total (0 solved, 10 open/in progress)
 - **Authorship / Attribution** — 9 total (0 solved, 9 open/in progress)
@@ -59,7 +59,7 @@ Iconic open problems in world history, epigraphy, authorship, and historical cry
 
 ---
 
-## Open Archival Problems — Digitized & Tractable (55)
+## Open Archival Problems — Digitized & Tractable (54)
 
 Digitized manuscripts, diaries, sketchbooks, ledgers, letters, ship logs, and archival ciphers lacking public attribution or decipherment—ordered from highest to lowest historical impact.
 
@@ -71,7 +71,6 @@ Digitized manuscripts, diaries, sketchbooks, ledgers, letters, ship logs, and ar
 | `5/5 — Major` | `058` | [Continental Congress Revolutionary War Diplomatic Passages Still Undeciphered (1779–1782)](./problems/058-continental-congress-1779-1782-undeciphered-dispatches/README.md) | Historical Cipher | 1779–1782 | Encrypted sentences from American Revolutionary War commissioners in Paris, Madrid, and St. Petersburg left undeciphered in Wharton's Diplomatic Correspondence and William F. Friedman's 1956 file. | `OPEN` |
 | `4/5 — High` | `014` | [Illustrated Sketchbook of the Bark Orray Taft (Hudson Bay Whaling Voyage, 1865)](./problems/014-orray-taft-1865-arctic-sketchbook/README.md) | Photo Album / Sketchbook | April–October 1865 | Illustrated 1865 Arctic/Hudson Bay whaling sketchbook aboard the bark Orray Taft. | `OPEN` |
 | `4/5 — High` | `018` | [Thomas A. Edison Laboratory Notebook CJ071 (Unidentified Engineer at Ogden Works, 1900)](./problems/018-edison-1900-ogden-works-notebook/README.md) | Ledger / Notebook | May–September 1900 | Thomas A. Edison laboratory notebook from the 1900 Ogden iron-ore works kept with an unidentified Edison engineer. | `OPEN` |
-| `4/5 — High` | `029` | [Unread Confederate Vigenère Cipher Telegrams in Gen. Richard Taylor's Letter-Books (1865)](./problems/029-confederate-taylor-1865-cipher-telegrams/README.md) | Historical Cipher | February–April 1865 | Unread Confederate field telegrams from the Mobile campaign and Wilson's Raid omitted from the Official Records. | `OPEN` |
 | `4/5 — High` | `030` | [Hautefort to Pomponne de Bellièvre Diplomatic Cipher Letters (Grenoble, March 1584)](./problems/030-hautefort-1584-french-diplomatic-cipher/README.md) | Historical Cipher | March 1584 | Six full pages of 1584 French Wars of Religion diplomatic cipher correspondence under Henry III. | `OPEN` |
 | `4/5 — High` | `035` | [War of 1812 Journal Kept on Board U.S. Frigate Congress (1813)](./problems/035-uss-congress-1813-war-of-1812-journal/README.md) | Maritime Journal | January 1 – December 1, 1813 | 362-page wartime naval journal kept aboard USS Congress under Capt. John Smith during the War of 1812 (writer unknown). | `OPEN` |
 | `4/5 — High` | `036` | [Boston Navy Yard Repair Account Book for USS Constitution (1820–1821)](./problems/036-uss-constitution-1820-navy-yard-account-book/README.md) | Ledger / Notebook | December 1820 – April 1821 | Unattributed 1820–1821 repair ledger covering USS Constitution ('Old Ironsides') and other warships at the Boston Navy Yard. | `OPEN` |
