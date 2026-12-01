@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| **Status** | `OPEN` |
+| **Status** | `IN_PROGRESS (Narrowed)` |
 | **Importance** | `3/5 — Notable` |
 | **Why It Matters** | Rare Hudson River (New York) whaling dual-voyage journal (`keeper unknown`) offering a direct two-ship crew intersection. |
 | **Category** | Maritime Journal |
@@ -15,6 +15,7 @@
 ## Known Clues
 
 - Two Hudson, NY whaling voyages in one volume: Bark *Washington* (1831–1834, Capt. Samuel Barrett) and Ship *George Clinton* (1834–1838 voyage; entries in this volume run through 1836).
+- **Progress Notes ([RESEARCH.md](./RESEARCH.md)):** Hudson River Valley Heritage (`hrvh.org`) confirms **no complete official crew list survives** for *George Clinton* (427 tons, departed Hudson Aug. 16, 1834, 1,459 bbls sperm oil, wrecked off Little Egg Harbor, NJ Jan. 18, 1838) and uncovers the prime comparative candidate: **Charles C. Coffin**, who sailed under Capt. Samuel Barrett on *Washington* (1831) and kept the attributed 1834–1837 *George Clinton* logbook held at Providence Public Library. Direct scan audit of `KWM-1013` (especially why entries cease in 1836) and handwriting comparison with Coffin's PPL logbook will settle the attribution.
 - **Direct IIIF Scan (Page 1):** `https://iiif.archive.org/iiif/KWM-1013$1/full/1200,/0/default.jpg`
 
 ## Suggested Investigation Strategy

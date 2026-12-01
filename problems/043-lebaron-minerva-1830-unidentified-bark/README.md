@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| **Status** | `OPEN` |
+| **Status** | `IN_PROGRESS (Narrowed)` |
 | **Importance** | `3/5 — Notable` |
 | **Why It Matters** | Three-voyage whaling account and logbook spanning 1830–1843 containing an unidentified 1830–1832 vessel tentatively guessed as '[Lebarroux?]'. |
 | **Category** | Maritime Journal |
@@ -15,6 +15,7 @@
 ## Known Clues
 
 - 40 digitized pages; links three dated voyages: unknown bark (Mar.–July 1830 & Sept. 1830–May 1832), *Minerva* of New Bedford (1839–1840), and *LeBaron* of Mattapoisett (Mar. 1842 – June 1843), masters John J. Parker and Warren Howland.
+- **Progress Notes ([RESEARCH.md](./RESEARCH.md)):** Whaling registry verification **chronologically refutes `[Lebarroux?]` (1830–1832) = *LeBaron***—brig/bark *LeBaron* was not built until **1831** (Addison, ME) and did not begin whaling until July 1837. Locks the 1842–1843 *LeBaron* entries to **Dec. 22, 1841 – May 8, 1844 (Atlantic, Capt. John J. Parker)** and links **Capt. Warren Howland** (*Minerva*) to the New Bedford Parker shipping circle; awaits direct scan inspection of `journaloflebaron00leba_0` to re-read `[Lebarroux?]` and intersect rosters.
 - **Direct IIIF Scan (Page 1):** `https://iiif.archive.org/iiif/journaloflebaron00leba_0$1/full/1200,/0/default.jpg`
 
 ## Suggested Investigation Strategy

@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| **Status** | `OPEN (Gated - Browser Needed)` |
+| **Status** | `IN_PROGRESS (Narrowed)` |
 | **Importance** | `3/5 — Notable` |
 | **Why It Matters** | 1862–1863 Civil War soldier's diary with a cataloged unit/geography puzzle in the American West. |
 | **Category** | Personal Diary |
@@ -37,4 +37,4 @@ To mark this problem **SOLVED**, provide:
 An initial single-page TIFF (`ui:testcwd_4459/OBJ/OBJ.0`) has been transcribed:
 > *"Monday Sept 1st — Started this morning at 1/2 after 6 and crossed the stream & traveled up the valley 3 or 4 miles, then road leaves valley and goes over rough hills & rough roads to a swampy valley where the boys saw 2 bears come down from the hills & go into the swamp. Fired one shot at them but did not take effect. Good grass..."*
 
-**Note:** Monday fell on September 1 in **1862**. The terrain (*rough hills, swampy valley, 2 bears, good grass*) confirms the writer was in mountainous/forested country rather than the Arizona desert on Sept. 1, 1862 — consistent with the catalog's unit/date anomaly. Full manuscript pages/PDF are needed to complete the author identification.
+**Note:** Monday fell on September 1 in **1862**. The terrain (*rough hills, swampy valley, 2 bears, good grass*) confirms the writer was in mountainous/forested country rather than the Arizona desert on Sept. 1, 1862 — consistent with the catalog's unit/date anomaly. See [RESEARCH.md](./RESEARCH.md) for the full regimental cross-check against Orton (1890) proving **Company C, 4th California Infantry** was at Fort Walla Walla (through Aug. 14, 1862) and Benicia Barracks (Aug./Sept. 1862 – March 1863), recovered back-ledger transcriptions (`Accounts Page 01` clothing prices & `Accounts Page 16` `Patts & Co` / sutler bills), and the two concrete unit resolutions (San Luis Obispo/Southern California 4th CA Inf. detachment vs. Company C, 5th CA Infantry) ready for browser verification.

@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| **Status** | `OPEN` |
+| **Status** | `IN_PROGRESS (Narrowed)` |
 | **Importance** | `3/5 — Notable` |
 | **Why It Matters** | Double mystery (both ship and author unknown) on a NY–England merchant voyage months before the 1807 Embargo Act. |
 | **Category** | Maritime Journal |
@@ -20,6 +20,7 @@ A 46-page double mystery: **both** the merchant vessel AND the journal keeper ar
 
 - Catalog explicitly names the New York managing agent: **Noah Scovell and Son**!
 - Exact departure (March 26, 1807) and return (August 10, 1807) dates.
+- **Progress Notes ([RESEARCH.md](./RESEARCH.md)):** NBWM `MSS 81` (Noah Scovell Papers) confirms the vessel sailed under **Capt. Noah Scovell Jr.** (1781–1833) on the Liverpool–New York trade and narrows the 1807 candidate pool to the small Scovell transatlantic fleet (**Ship *Cotton Planter***, **Ship *Commerce***, **Schooner *Fair Play***, or a repeat voyage of **Ship *General Hamilton***), awaiting direct scan audit of `journalkeptonboa00unse` and Aug. 1807 NY marine intelligence.
 - **Direct IIIF Scan (Page 1):** `https://iiif.archive.org/iiif/journalkeptonboa00unse$1/full/1200,/0/default.jpg`
 
 ## Suggested Investigation Strategy

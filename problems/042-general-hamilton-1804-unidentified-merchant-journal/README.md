@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| **Status** | `OPEN` |
+| **Status** | `IN_PROGRESS (Narrowed)` |
 | **Importance** | `3/5 — Notable` |
 | **Why It Matters** | Early federal-era dual merchant logbook (Oct. 1804 – Apr. 1806) in the Noah Scovell Papers: 1804 first vessel and logbook keeper (likely a mate under Master Noah Scovell Jr.) remain unidentified. |
 | **Category** | Maritime Journal |
@@ -15,6 +15,7 @@
 ## Known Clues
 
 - 32 digitized pages preserved in NBWM **`MSS 81` (Noah Scovell Papers)**: **Capt. Noah Scovell Jr.** commanded the **Ship *General Hamilton* of New York** on the 1805–1806 voyage, while both the **1804 first vessel** (Oct. 21 – Dec. 26, 1804 arriving New York) and the **mate/keeper** who wrote the log remain unidentified.
+- **Progress Notes ([RESEARCH.md](./RESEARCH.md)):** NBWM `MSS 81` (Noah Scovell Papers) locks Voyage 2 (**Ship *General Hamilton***, built Brooklyn 1805) to **May 23, 1805 – April 28, 1806** (NY -> Liverpool -> NY; cotton outbound; iron/cotton/flour return) and identifies **Ship *Cotton Planter*** of New York as the prime candidate for the unidentified **Oct. 21 – Dec. 26, 1804** first voyage (alongside *Commerce* & *Fair Play*), awaiting direct scan audit of `journalkeptonboa00unse_0` and Dec. 1804 NY shipping arrivals.
 - **Direct IIIF Scan (Page 1):** `https://iiif.archive.org/iiif/journalkeptonboa00unse_0$1/full/1200,/0/default.jpg`
 
 ## Suggested Investigation Strategy
