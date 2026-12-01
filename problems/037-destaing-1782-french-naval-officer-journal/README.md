@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| **Status** | `OPEN` |
+| **Status** | `IN_PROGRESS (Narrowed)` |
 | **Importance** | `4/5 — High` |
 | **Why It Matters** | Anonymous French naval officer's eyewitness campaign journal of Admiral d'Estaing's 1778–1779 American Revolutionary War fleet. |
 | **Category** | Authorship / Attribution |

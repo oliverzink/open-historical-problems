@@ -4,7 +4,7 @@ Math has had curated lists of open problems for centuries. History has thousands
 
 This project collects **104 open historical problems** in one place (spanning 3200 BCE to 1990), ranked by historical impact. Each problem gets its own folder with links to the digitized scans, what is known so far, and, once someone cracks it, a primary-source proof that anyone can check for themselves.
 
-Right now the list covers **[27 classic grand challenges](./PROBLEMS.md#classic-grand-challenges-27)**, **[56 open archival mysteries](./PROBLEMS.md#open-archival-problems--digitized--tractable-51)**, **[8 partially narrowed cases](./PROBLEMS.md#in-progress--partially-narrowed-8)**, and **[13 solved problems](./PROBLEMS.md#solved-problems-13)**. Browse the full catalog in **[PROBLEMS.md](./PROBLEMS.md)**, or see **[METHODOLOGY.md](./METHODOLOGY.md)** for what counts as a proof.
+Right now the list covers **[27 classic grand challenges](./PROBLEMS.md#classic-grand-challenges-27)**, **[55 open archival mysteries](./PROBLEMS.md#open-archival-problems--digitized--tractable-50)**, **[9 partially narrowed cases](./PROBLEMS.md#in-progress--partially-narrowed-9)**, and **[13 solved problems](./PROBLEMS.md#solved-problems-13)**. Browse the full catalog in **[PROBLEMS.md](./PROBLEMS.md)**, or see **[METHODOLOGY.md](./METHODOLOGY.md)** for what counts as a proof.
 
 ---
 
