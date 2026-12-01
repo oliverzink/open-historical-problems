@@ -2,9 +2,9 @@
 
 Math has had curated lists of open problems for centuries. History has thousands of solvable open questions too, but most of them sit buried in museum catalogs and library finding aids: anonymous diaries, unattributed sketchbooks, ship logs with no named keeper, letters to unknown recipients, and unread cipher dispatches.
 
-This project collects **105 open historical problems** in one place (spanning 3200 BCE to 1990), ranked by historical impact. Each problem gets its own folder with links to the digitized scans, what is known so far, and, once someone cracks it, a primary-source proof that anyone can check for themselves.
+This project collects **104 open historical problems** in one place (spanning 3200 BCE to 1990), ranked by historical impact. Each problem gets its own folder with links to the digitized scans, what is known so far, and, once someone cracks it, a primary-source proof that anyone can check for themselves.
 
-Right now the list covers **[27 classic grand challenges](./PROBLEMS.md#classic-grand-challenges-27)**, **[59 open archival mysteries](./PROBLEMS.md#open-archival-problems--digitized--tractable-54)**, **[6 partially narrowed cases](./PROBLEMS.md#in-progress--partially-narrowed-6)**, and **[13 solved problems](./PROBLEMS.md#solved-problems-13)**. Browse the full catalog in **[PROBLEMS.md](./PROBLEMS.md)**, or see **[METHODOLOGY.md](./METHODOLOGY.md)** for what counts as a proof.
+Right now the list covers **[27 classic grand challenges](./PROBLEMS.md#classic-grand-challenges-27)**, **[58 open archival mysteries](./PROBLEMS.md#open-archival-problems--digitized--tractable-53)**, **[6 partially narrowed cases](./PROBLEMS.md#in-progress--partially-narrowed-6)**, and **[13 solved problems](./PROBLEMS.md#solved-problems-13)**. Browse the full catalog in **[PROBLEMS.md](./PROBLEMS.md)**, or see **[METHODOLOGY.md](./METHODOLOGY.md)** for what counts as a proof.
 
 ---
 
@@ -56,7 +56,6 @@ A few of the `5/5` and `4/5` problems from [PROBLEMS.md](./PROBLEMS.md), mixing 
 | `5/5 — Major` | [`056`](./problems/056-ferdinand-aragon-1478-seville-cipher/README.md) | Prince Ferdinand's cipher page from Seville to King John II of Aragon | June 1478 | Open (ACA Barcelona / PARES) |
 | `5/5 — Major` | [`057`](./problems/057-emperor-leopold-i-1680-charles-ii-cipher/README.md) | Emperor Leopold I's autograph cipher letter to King Charles II of Spain | Apr. 1680 | Open (BNE Madrid) |
 | `5/5 — Major` | [`072`](./problems/072-letters-of-junius-1769-1772/README.md) | Identity of 'Junius' (London political letters in the *Public Advertiser*) | 1769–1772 | Open (IA / British Library) |
-| `5/5 — Major` | [`058`](./problems/058-continental-congress-1779-1782-undeciphered-dispatches/README.md) | Undeciphered American Revolutionary War diplomatic cipher passages | 1779–1782 | Open (NARA / Founders Online) |
 | `5/5 — Major` | [`079`](./problems/079-dorabella-cipher-edward-elgar-1897/README.md) | Edward Elgar's 87-character Dorabella Cipher | July 1897 | Open (1937 Facsimile) |
 | `4/5 — High` | [`030`](./problems/030-hautefort-1584-french-diplomatic-cipher/README.md) | Six unread pages of 1584 French Wars of Religion diplomatic cipher | Mar. 1584 | Open (BnF Gallica) |
 | `4/5 — High` | [`035`](./problems/035-uss-congress-1813-war-of-1812-journal/README.md) | War of 1812 journal aboard U.S. Frigate *Congress* (362 pages, writer unknown) | 1813 | Open (Internet Archive) |

@@ -1,6 +1,6 @@
 # Open Historical Problems — Master Index
 
-**105 problems** (3200 BCE – 1990 CE) &nbsp;·&nbsp; **[13 Solved](#solved-problems-13)** &nbsp;·&nbsp; **[6 In Progress](#in-progress--partially-narrowed-6)** &nbsp;·&nbsp; **[27 Classic Grand Challenges](#classic-grand-challenges-27)** &nbsp;·&nbsp; **[54 Open Archival Problems](#open-archival-problems--digitized--tractable-54)** &nbsp;·&nbsp; **[5 Browser / Gated](#open-archival-problems--browser--gated-access-5)**
+**104 problems** (3200 BCE – 1990 CE) &nbsp;·&nbsp; **[13 Solved](#solved-problems-13)** &nbsp;·&nbsp; **[6 In Progress](#in-progress--partially-narrowed-6)** &nbsp;·&nbsp; **[27 Classic Grand Challenges](#classic-grand-challenges-27)** &nbsp;·&nbsp; **[53 Open Archival Problems](#open-archival-problems--digitized--tractable-53)** &nbsp;·&nbsp; **[5 Browser / Gated](#open-archival-problems--browser--gated-access-5)**
 
 Every problem is ranked by **Historical Importance / Impact** (`5/5` highest):
 - **`5/5 — Major`**: Undeciphered ancient scripts, royal/national diplomacy, major turning points, or famous unsolved historical identities.
@@ -11,7 +11,7 @@ Every problem is ranked by **Historical Importance / Impact** (`5/5` highest):
 ## By Category
 
 - **Maritime Journal** — 21 total (3 solved, 18 open/in progress)
-- **Historical Cipher** — 18 total (1 solved, 17 open/in progress)
+- **Historical Cipher** — 17 total (1 solved, 16 open/in progress)
 - **Personal Diary** — 18 total (5 solved, 13 open/in progress)
 - **Undeciphered Script** — 10 total (0 solved, 10 open/in progress)
 - **Authorship / Attribution** — 9 total (0 solved, 9 open/in progress)
@@ -59,7 +59,7 @@ Iconic open problems in world history, epigraphy, authorship, and historical cry
 
 ---
 
-## Open Archival Problems — Digitized & Tractable (54)
+## Open Archival Problems — Digitized & Tractable (53)
 
 Digitized manuscripts, diaries, sketchbooks, ledgers, letters, ship logs, and archival ciphers lacking public attribution or decipherment—ordered from highest to lowest historical impact.
 
@@ -68,7 +68,6 @@ Digitized manuscripts, diaries, sketchbooks, ledgers, letters, ship logs, and ar
 | `5/5 — Major` | `031` | [King Louis XI's Unread Péronne Cipher to the Duke of Milan (Oct. 13, 1468)](./problems/031-louis-xi-1468-peronne-cipher/README.md) | Historical Cipher | October 13, 1468 | Secret royal cipher written by King Louis XI from Péronne while held by Charles the Bold (Oct. 1468). | `OPEN` |
 | `5/5 — Major` | `056` | [Prince Ferdinand (Later King Ferdinand II) to King John II of Aragon — 1478 Seville Cipher](./problems/056-ferdinand-aragon-1478-seville-cipher/README.md) | Historical Cipher | June 9, 1478 | Entire first page in cipher written from Seville by Prince Ferdinand to his father King John II on June 9, 1478 during the War of the Castilian Succession. | `OPEN` |
 | `5/5 — Major` | `057` | [Holy Roman Emperor Leopold I's Autograph Cipher Letter to King Charles II of Spain (1680)](./problems/057-emperor-leopold-i-1680-charles-ii-cipher/README.md) | Historical Cipher | April 14, 1680 | Autograph royal cipher letter written from Prague on April 14, 1680 between the two heads of the House of Habsburg. | `OPEN` |
-| `5/5 — Major` | `058` | [Continental Congress Revolutionary War Diplomatic Passages Still Undeciphered (1779–1782)](./problems/058-continental-congress-1779-1782-undeciphered-dispatches/README.md) | Historical Cipher | 1779–1782 | Encrypted sentences from American Revolutionary War commissioners in Paris, Madrid, and St. Petersburg left undeciphered in Wharton's Diplomatic Correspondence and William F. Friedman's 1956 file. | `OPEN` |
 | `4/5 — High` | `014` | [Illustrated Sketchbook of the Bark Orray Taft (Hudson Bay Whaling Voyage, 1865)](./problems/014-orray-taft-1865-arctic-sketchbook/README.md) | Photo Album / Sketchbook | April–October 1865 | Illustrated 1865 Arctic/Hudson Bay whaling sketchbook aboard the bark Orray Taft. | `OPEN` |
 | `4/5 — High` | `018` | [Thomas A. Edison Laboratory Notebook CJ071 (Unidentified Engineer at Ogden Works, 1900)](./problems/018-edison-1900-ogden-works-notebook/README.md) | Ledger / Notebook | May–September 1900 | Thomas A. Edison laboratory notebook from the 1900 Ogden iron-ore works kept with an unidentified Edison engineer. | `OPEN` |
 | `4/5 — High` | `030` | [Hautefort to Pomponne de Bellièvre Diplomatic Cipher Letters (Grenoble, March 1584)](./problems/030-hautefort-1584-french-diplomatic-cipher/README.md) | Historical Cipher | March 1584 | Six full pages of 1584 French Wars of Religion diplomatic cipher correspondence under Henry III. | `OPEN` |
