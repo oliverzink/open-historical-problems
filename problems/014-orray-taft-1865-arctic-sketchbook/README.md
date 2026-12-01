@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| **Status** | `OPEN` |
+| **Status** | `IN_PROGRESS (Narrowed)` |
 | **Importance** | `4/5 — High` |
 | **Why It Matters** | Illustrated 1865 Arctic/Hudson Bay whaling sketchbook aboard the bark Orray Taft. |
 | **Category** | Photo Album / Sketchbook |
