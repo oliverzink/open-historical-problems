@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| **Status** | `OPEN` |
+| **Status** | `IN_PROGRESS (Narrowed)` |
 | **Importance** | `4/5 — High` |
 | **Why It Matters** | 68-page anonymous 17th-century French illustrated travelogue from Rome to Jerusalem and Egypt with architectural plans, elevations, coin drawings, and a Neapolitan glossary. |
 | **Category** | Personal Diary |
