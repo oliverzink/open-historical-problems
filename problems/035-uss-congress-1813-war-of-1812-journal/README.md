@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| **Status** | `OPEN` |
+| **Status** | `IN_PROGRESS (Narrowed)` |
 | **Importance** | `4/5 — High` |
 | **Why It Matters** | 362-page wartime naval journal kept aboard USS Congress under Capt. John Smith during the War of 1812 (writer unknown). |
 | **Category** | Maritime Journal |

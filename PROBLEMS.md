@@ -1,6 +1,6 @@
 # Open Historical Problems — Master Index
 
-**104 problems** (3200 BCE – 1990 CE) &nbsp;·&nbsp; **[13 Solved](#solved-problems-13)** &nbsp;·&nbsp; **[7 In Progress](#in-progress--partially-narrowed-7)** &nbsp;·&nbsp; **[27 Classic Grand Challenges](#classic-grand-challenges-27)** &nbsp;·&nbsp; **[52 Open Archival Problems](#open-archival-problems--digitized--tractable-52)** &nbsp;·&nbsp; **[5 Browser / Gated](#open-archival-problems--browser--gated-access-5)**
+**104 problems** (3200 BCE – 1990 CE) &nbsp;·&nbsp; **[13 Solved](#solved-problems-13)** &nbsp;·&nbsp; **[8 In Progress](#in-progress--partially-narrowed-8)** &nbsp;·&nbsp; **[27 Classic Grand Challenges](#classic-grand-challenges-27)** &nbsp;·&nbsp; **[51 Open Archival Problems](#open-archival-problems--digitized--tractable-51)** &nbsp;·&nbsp; **[5 Browser / Gated](#open-archival-problems--browser--gated-access-5)**
 
 Every problem is ranked by **Historical Importance / Impact** (`5/5` highest):
 - **`5/5 — Major`**: Undeciphered ancient scripts, royal/national diplomacy, major turning points, or famous unsolved historical identities.
@@ -59,7 +59,7 @@ Iconic open problems in world history, epigraphy, authorship, and historical cry
 
 ---
 
-## Open Archival Problems — Digitized & Tractable (52)
+## Open Archival Problems — Digitized & Tractable (51)
 
 Digitized manuscripts, diaries, sketchbooks, ledgers, letters, ship logs, and archival ciphers lacking public attribution or decipherment—ordered from highest to lowest historical impact.
 
@@ -70,7 +70,6 @@ Digitized manuscripts, diaries, sketchbooks, ledgers, letters, ship logs, and ar
 | `5/5 — Major` | `057` | [Holy Roman Emperor Leopold I's Autograph Cipher Letter to King Charles II of Spain (1680)](./problems/057-emperor-leopold-i-1680-charles-ii-cipher/README.md) | Historical Cipher | April 14, 1680 | Autograph royal cipher letter written from Prague on April 14, 1680 between the two heads of the House of Habsburg. | `OPEN` |
 | `4/5 — High` | `018` | [Thomas A. Edison Laboratory Notebook CJ071 (Unidentified Engineer at Ogden Works, 1900)](./problems/018-edison-1900-ogden-works-notebook/README.md) | Ledger / Notebook | May–September 1900 | Thomas A. Edison laboratory notebook from the 1900 Ogden iron-ore works kept with an unidentified Edison engineer. | `OPEN` |
 | `4/5 — High` | `030` | [Hautefort to Pomponne de Bellièvre Diplomatic Cipher Letters (Grenoble, March 1584)](./problems/030-hautefort-1584-french-diplomatic-cipher/README.md) | Historical Cipher | March 1584 | Six full pages of 1584 French Wars of Religion diplomatic cipher correspondence under Henry III. | `OPEN` |
-| `4/5 — High` | `035` | [War of 1812 Journal Kept on Board U.S. Frigate Congress (1813)](./problems/035-uss-congress-1813-war-of-1812-journal/README.md) | Maritime Journal | January 1 – December 1, 1813 | 362-page wartime naval journal kept aboard USS Congress under Capt. John Smith during the War of 1812 (writer unknown). | `OPEN` |
 | `4/5 — High` | `036` | [Boston Navy Yard Repair Account Book for USS Constitution (1820–1821)](./problems/036-uss-constitution-1820-navy-yard-account-book/README.md) | Ledger / Notebook | December 1820 – April 1821 | Unattributed 1820–1821 repair ledger covering USS Constitution ('Old Ironsides') and other warships at the Boston Navy Yard. | `OPEN` |
 | `4/5 — High` | `037` | [Extrait du Journal d'un Officier de la Marine de l'Escadre de M. le Comte d'Estaing (1782)](./problems/037-destaing-1782-french-naval-officer-journal/README.md) | Authorship / Attribution | 1778–1782 | Anonymous French naval officer's eyewitness campaign journal of Admiral d'Estaing's 1778–1779 American Revolutionary War fleet. | `OPEN` |
 | `4/5 — High` | `038` | [Late 14th-Century Italian Latin Medical Manuscript of Anonymous Tracts](./problems/038-yale-14th-century-italian-medical-manuscript/README.md) | Authorship / Attribution | Late 14th Century | Eight-leaf late-14th-century Italian medical codex containing several unattributed Latin medical tracts. | `OPEN` |
@@ -134,11 +133,12 @@ Digitized online behind institutional anti-bot challenges or interactive viewers
 
 ---
 
-## In Progress / Partially Narrowed (7)
+## In Progress / Partially Narrowed (8)
 
 | Importance | ID | Problem | Category | Era | Why It Matters | Status |
 |---|---|---|---|---|---|---|
 | `4/5 — High` | `014` | [Illustrated Sketchbook of the Bark Orray Taft (Hudson Bay Whaling Voyage, 1865)](./problems/014-orray-taft-1865-arctic-sketchbook/README.md) ([Notes](./problems/014-orray-taft-1865-arctic-sketchbook/RESEARCH.md)) | Photo Album / Sketchbook | April–October 1865 | All 72 leaves + companion log `KWM 276-1` + 24-man crew list audited: first-person anchor (`p64`) places the artist in the **Starboard Boat**; Parker, Blossom, G. B. Borden & Garvin eliminated by handwriting plus Van Tassall, Brown, Crow, Ferguson, Cooper, Steward, Cook, Potter & Donellson eliminated by internal scenes; awaits NBWM shipping articles/provenance file. | `IN_PROGRESS (Narrowed)` |
+| `4/5 — High` | `035` | [War of 1812 Journal Kept on Board U.S. Frigate Congress (1813)](./problems/035-uss-congress-1813-war-of-1812-journal/README.md) ([Notes](./problems/035-uss-congress-1813-war-of-1812-journal/RESEARCH.md)) | Maritime Journal | January 1 – December 1, 1813 | Uncovered 8 laid-in leaves of Capt. John Smith's 1811–1813 letterbook (`p3`–`p10`) and a back-flyleaf South Atlantic lunar table (`p361`); single continuous phonetic hand (`p13`–`p349`) eliminates Sailing Master William M. Caldwell (`"joined the Ship"`, Apr. 5), Cheever Felch, and Thomas Swan; awaits full mid-cruise scan & NARA muster roll check. | `IN_PROGRESS (Narrowed)` |
 | `4/5 — High` | `022` | [Civil War Stone Fleet No. 2 Volume: Identifying the 3rd Unidentified Vessel (1861–1871)](./problems/022-stone-fleet-1861-unidentified-vessel/README.md) | Maritime Journal | 1861–1871 | 3rd vessel narrowed to New Bedford bark *Northern Light* (1867–1871, Capt. Michael Baker / 1st Mate Henry B. Chase); Archive.org `journalofamerica00amer_2` has swapped 1849 scans blocking direct scan verification. | `IN_PROGRESS (Swapped Scans)` |
 | `4/5 — High` | `028` | [Journal of the Steam Whaler Alexander (San Francisco -> Bering Sea & Arctic, 1902)](./problems/028-alexander-1902-arctic-steam-whaler/README.md) | Maritime Journal | April–November 1902 | Back pages (`[75]`–`[79]`) log 1909–1911 boat-by-boat catches of Brig *Daisy*, pointing to Capt. George W. Smith pending 1902 crew manifest or handwriting check against `Wh D134 1909L`. | `IN_PROGRESS (Narrowed)` |
 | `4/5 — High` | `084` | [Un Journal d'un Voyage de Trazegnies à Rome (1782–1783, Cataloged as 1792–1793)](./problems/084-trazegnies-to-rome-1792-1793-grand-tour-journal/README.md) | Personal Diary | Sept. 1782 – 1783 | Caught a 10-year dating error in McGill's catalog: author saw Grand Duke Paul & Maria Feodorovna in Strasbourg before departing Sept. 17, pinning Trazegnies departure to Sept. 4, 1782; exact Trazegnies/Liessies traveler pending. | `IN_PROGRESS (Date Corrected)` |
