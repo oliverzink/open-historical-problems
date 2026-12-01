@@ -1,6 +1,6 @@
 # Open Historical Problems — Master Index
 
-**104 problems** (3200 BCE – 1990 CE) &nbsp;·&nbsp; **[10 Solved](#solved-problems-10)** &nbsp;·&nbsp; **[5 In Progress](#in-progress--partially-narrowed-5)** &nbsp;·&nbsp; **[27 Classic Grand Challenges](#classic-grand-challenges-27)** &nbsp;·&nbsp; **[56 Open Archival Problems](#open-archival-problems--digitized--tractable-56)** &nbsp;·&nbsp; **[6 Browser / Gated](#open-archival-problems--browser--gated-access-6)**
+**106 problems** (3200 BCE – 1990 CE) &nbsp;·&nbsp; **[12 Solved](#solved-problems-12)** &nbsp;·&nbsp; **[6 In Progress](#in-progress--partially-narrowed-6)** &nbsp;·&nbsp; **[27 Classic Grand Challenges](#classic-grand-challenges-27)** &nbsp;·&nbsp; **[56 Open Archival Problems](#open-archival-problems--digitized--tractable-56)** &nbsp;·&nbsp; **[5 Browser / Gated](#open-archival-problems--browser--gated-access-5)**
 
 Every problem is ranked by **Historical Importance / Impact** (`5/5` highest):
 - **`5/5 — Major`**: Undeciphered ancient scripts, royal/national diplomacy, major turning points, or famous unsolved historical identities.
@@ -15,7 +15,7 @@ Every problem is ranked by **Historical Importance / Impact** (`5/5` highest):
 - **Personal Diary** — 18 total (5 solved, 13 open/in progress)
 - **Undeciphered Script** — 10 total (0 solved, 10 open/in progress)
 - **Authorship / Attribution** — 9 total (0 solved, 9 open/in progress)
-- **Correspondence** — 9 total (1 solved, 8 open/in progress)
+- **Correspondence** — 11 total (3 solved, 8 open/in progress)
 - **Ledger / Notebook** — 8 total (1 solved, 7 open/in progress)
 - **Photo Album / Sketchbook** — 4 total (0 solved, 4 open/in progress)
 - **Identity / Culprit** — 3 total (0 solved, 3 open/in progress)
@@ -124,14 +124,13 @@ Digitized manuscripts, diaries, sketchbooks, ledgers, letters, ship logs, and ar
 
 ---
 
-## Open Archival Problems — Browser / Gated Access (6)
+## Open Archival Problems — Browser / Gated Access (5)
 
 Digitized online behind institutional anti-bot challenges or interactive viewers (viewable in a standard browser session).
 
 | Importance | ID | Problem | Category | Era | Why It Matters | Status |
 |---|---|---|---|---|---|---|
-| `4/5 — High` | `101` | [Edward Jenner's Eight Letters to Unidentified Recipients (1807–1821)](./problems/101-edward-jenner-1807-1821-unidentified-recipients/README.md) | Correspondence | 1807–1821 | Eight original letters by smallpox vaccine pioneer Edward Jenner to unnamed correspondents at Duke, including a March 26, 1821 loyalty-oath letter to `"My Lord"`. | `OPEN (Gated - Browser Needed)` |
-| `4/5 — High` | `102` | [Benjamin Rush's Letters to Unidentified Recipients (1777–1812)](./problems/102-benjamin-rush-1777-1812-unidentified-recipients/README.md) | Correspondence | 1777–1812 | Six Declaration-signer letters at Duke spanning Continental Army service (1777), the 1800 election crisis, and the War of 1812 with recipients cataloged as unidentified. | `OPEN (Gated - Browser Needed)` |
+| `4/5 — High` | `105` | [Edward Jenner's Six Remaining Letters to Unidentified Recipients (1807–1820)](./problems/105-edward-jenner-1807-1820-unidentified-recipients/README.md) | Correspondence | 1807–1820 | Six original Cheltenham and Berkeley letters by smallpox vaccine pioneer Edward Jenner to unnamed correspondents at Duke (plus an 1805 William Turton letter). | `OPEN (Gated - Browser Needed)` |
 | `4/5 — High` | `034` | [Journal of an Unidentified Passenger on the NZ Company Survey Ship Cuba (1839–1840)](./problems/034-cuba-1839-new-zealand-survey-journal/README.md) | Maritime Journal | September 1839 – January 1840 | Anonymous passenger journal on the New Zealand Company's advance survey ship Cuba (1839–1840). | `OPEN (Gated - Browser Needed)` |
 | `3/5 — Notable` | `103` | [Elizabeth Gurney Fry Letter to an Unidentified Quaker Acquaintance (Sept. 23, 1841)](./problems/103-elizabeth-fry-1841-unidentified-quaker-letter/README.md) | Correspondence | September 23, 1841 | Letter from renowned British prison reformer Elizabeth Fry immediately after her 1841 European tour to an unnamed Quaker acquaintance (Duke Rubenstein Library). | `OPEN (Gated - Browser Needed)` |
 | `3/5 — Notable` | `104` | [Emma Goldman Papers — Unidentified Correspondents (1910–1938)](./problems/104-emma-goldman-papers-unidentified-correspondents/README.md) | Correspondence | 1910–1938 | Unidentified senders and addressee in Duke's Emma Goldman Papers (1910 New York letter, undated letter to *L'Adunata dei refrattari*, 1934 Arent letter, 1938? unknown recipient). | `OPEN (Gated - Browser Needed)` |
@@ -139,25 +138,28 @@ Digitized online behind institutional anti-bot challenges or interactive viewers
 
 ---
 
-## In Progress / Partially Narrowed (5)
+## In Progress / Partially Narrowed (6)
 
 | Importance | ID | Problem | Category | Era | Why It Matters | Status |
 |---|---|---|---|---|---|---|
 | `4/5 — High` | `022` | [Civil War Stone Fleet No. 2 Volume: Identifying the 3rd Unidentified Vessel (1861–1871)](./problems/022-stone-fleet-1861-unidentified-vessel/README.md) | Maritime Journal | 1861–1871 | 3rd vessel narrowed to New Bedford bark *Northern Light* (1867–1871, Capt. Michael Baker / 1st Mate Henry B. Chase); Archive.org `journalofamerica00amer_2` has swapped 1849 scans blocking direct scan verification. | `IN_PROGRESS (Swapped Scans)` |
 | `4/5 — High` | `028` | [Journal of the Steam Whaler Alexander (San Francisco -> Bering Sea & Arctic, 1902)](./problems/028-alexander-1902-arctic-steam-whaler/README.md) | Maritime Journal | April–November 1902 | Back pages (`[75]`–`[79]`) log 1909–1911 boat-by-boat catches of Brig *Daisy*, pointing to Capt. George W. Smith pending 1902 crew manifest or handwriting check against `Wh D134 1909L`. | `IN_PROGRESS (Narrowed)` |
 | `4/5 — High` | `084` | [Un Journal d'un Voyage de Trazegnies à Rome (1782–1783, Cataloged as 1792–1793)](./problems/084-trazegnies-to-rome-1792-1793-grand-tour-journal/README.md) | Personal Diary | Sept. 1782 – 1783 | Caught a 10-year dating error in McGill's catalog: author saw Grand Duke Paul & Maria Feodorovna in Strasbourg before departing Sept. 17, pinning Trazegnies departure to Sept. 4, 1782; exact Trazegnies/Liessies traveler pending. | `IN_PROGRESS (Date Corrected)` |
+| `3/5 — Notable` | `106` | [Benjamin Rush's 1800–1810 Letters to Unidentified Recipients (Duke Rubenstein Library)](./problems/106-benjamin-rush-1800-1810-unidentified-recipients/README.md) ([Notes](./problems/106-benjamin-rush-1800-1810-unidentified-recipients/RESEARCH.md)) | Correspondence | 1800–1810 | Dec. 16, 1800 medical consultation narrowed to Rush's Maryland pupil **Dr. James Moat Anderson Jr. (1774–1830)** via his Dec. 2, 1800 incoming letter (`LCP MSS00134`, Vol. 1, pp. 79–80); `1802` & `1810` letters open. | `IN_PROGRESS (Narrowed)` |
 | `3/5 — Notable` | `006` | [Travel Diary of an Unidentified Widow (CT, MA, NY & OH, 1833–1834)](./problems/006-unidentified-widow-1833-travel-diary/README.md) | Personal Diary | 1833–1834 | Late husband proven as Mr. Josiah Sabin (c. 1794–1832, late of NYC, d. Hamilton, NY — *Manlius Repository*, March 6, 1832); widow's own given/maiden name still pending. | `IN_PROGRESS (Husband Proven)` |
 | `2/5 — Local` | `004` | [Diary from the Barkentine Golden Sheaf (Gorham, ME / South America, 1885–1886)](./problems/004-golden-sheaf-1885-diary/README.md) ([Notes](./problems/004-golden-sheaf-1885-diary/RESEARCH.md)) | Personal Diary | 1885–1886 | 1885–1886 Gorham, ME health voyage diary aboard barkentine Golden Sheaf; 90% narrowed awaiting gated passenger/press records. | `IN_PROGRESS (Blocked - Gated)` |
 
 ---
 
-## Solved Problems (10)
+## Solved Problems (12)
 
 Each solved problem includes primary-source manuscript or archival-transcript scans, verbatim quotes, external record links, and explicit candidate elimination in its `SOLUTION.md`.
 
 | Importance | ID | Problem | Category | Era | Why It Matters | Status |
 |---|---|---|---|---|---|---|
 | `5/5 — Major` | `032` | [West Indies Travel Diary of an Unidentified British Young Woman (Feb.–Apr. 1885)](./problems/032-west-indies-1885-travel-diary/README.md) ([Proof](./problems/032-west-indies-1885-travel-diary/SOLUTION.md)) | Personal Diary | February 2 – April 10, 1885 | Misattributed diary of Countess of Cranbrook chronicling Viscount Cranbrook's 1885 West Indies tour, Porus railway opening, and Marianne North. | `SOLVED (Proven)` |
+| `4/5 — High` | `101` | [Edward Jenner's 1815 & 1821 Letters to Unidentified Recipients (Duke Rubenstein Library)](./problems/101-edward-jenner-1815-1821-duke-letters/README.md) ([Proof](./problems/101-edward-jenner-1815-1821-duke-letters/SOLUTION.md)) | Correspondence | Jan. 10, 1815 & Mar. 26, 1821 | Proven via enclosed Physician Extraordinary oath & Berkeley tithings: March 26, 1821 (`"My Lord"`) to **Francis Ingram-Seymour-Conway, 2nd Marquess of Hertford** (Lord Chamberlain), and Jan. 10, 1815 (`"My dear Doctor"` / `"dear William"`) to Jenner's nephew & Gloucestershire J.P. **Rev. William Davies, D.D.** | `SOLVED (Proven)` |
+| `4/5 — High` | `102` | [Benjamin Rush's 1778 York Hospital-Feud Letter & 1812 Madrid Academy Letter](./problems/102-benjamin-rush-1778-1812-duke-letters/README.md) ([Proof](./problems/102-benjamin-rush-1778-1812-duke-letters/SOLUTION.md)) | Correspondence | Jan. 27–29, 1778 & Aug. 11, 1812 | Aug. 11, 1812 Madrid Academy letter proven as **Dr. Samuel Latham Mitchill** (co-elected Oct. 24, 1805; incoming letter Aug. 4, 1812 in `LCP MSS00134`); `"autumn 1777"` letter redated to **Jan. 27–29, 1778 at York, PA** (Witherspoon hospital hearing & stolen French packet) to **Julia Stockton Rush**. | `SOLVED (High Confidence)` |
 | `4/5 — High` | `100` | [Anonymous North India Illustrated Diary (May 1, 1861 – March 29, 1865)](./problems/100-north-india-1861-1865-illustrated-diary/README.md) ([Proof](./problems/100-north-india-1861-1865-illustrated-diary/SOLUTION.md)) | Personal Diary | May 1, 1861 – March 29, 1865 | Four-year post-1857 Punjab & Kashmir diary proven as **Matilda Theresa (Hornby) Madden** (daughter of Liverpool Mayor Hugh Hornby of Sandown Hall) and **Maj.-Gen. Samuel Alexander Madden, C.B.** (51st Light Infantry) via 1861 Army List roster, Liverpool mail, Hornby siblings, and `"A's birthday 40 today"` (July 5, 1864). | `SOLVED (Proven)` |
 | `4/5 — High` | `085` | [Letters of a Captain's Wife (Cardiff to Indonesia & Hong Kong, 1883–1884)](./problems/085-captains-wife-letters-1883-cardiff-indonesia-hong-kong/README.md) ([Proof](./problems/085-captains-wife-letters-1883-cardiff-indonesia-hong-kong/SOLUTION.md)) | Correspondence | Nov. 1883 – May 1884 | Double mystery cracked via exact Hong Kong arrival (*China Mail*, Apr. 9, 1884), Woolwich/Bath records, and direct forensic handwriting match: final surviving letters of **Laura M. (Barnes) Bagley** aboard the doomed Bath ship ***Levi C. Wade*** (Capt. William Henry Bagley), lost with all hands after leaving Manila in July 1884. | `SOLVED (Proven)` |
 | `4/5 — High` | `015` | [Livre Journal de Dépenses des Équipages et des Écuries (Paris, 1752–1766)](./problems/015-paris-1766-aristocratic-stables-ledger/README.md) ([Proof](./problems/015-paris-1766-aristocratic-stables-ledger/SOLUTION.md)) | Ledger / Notebook | 1752–1766 | Ancien Régime Parisian stables ledger proven as **Messire Antoine-Pierre de Barillon d'Amoncourt** (Conseiller au Parlement de Paris) via `"ma sœur de Malleisseije"` / Maugarny hay and all 5 Houville-la-Branche farms. | `SOLVED (Proven)` |
