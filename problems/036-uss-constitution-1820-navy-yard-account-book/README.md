@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| **Status** | `OPEN` |
+| **Status** | `IN_PROGRESS (Narrowed)` |
 | **Importance** | `4/5 — High` |
 | **Why It Matters** | Unattributed 1820–1821 repair ledger covering USS Constitution ('Old Ironsides') and other warships at the Boston Navy Yard. |
 | **Category** | Ledger / Notebook |
