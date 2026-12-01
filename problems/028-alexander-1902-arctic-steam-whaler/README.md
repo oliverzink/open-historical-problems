@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| **Status** | `IN_PROGRESS (Narrowed)` |
+| **Status** | `IN_PROGRESS (Strongly Narrowed)` |
 | **Importance** | `4/5 — High` |
 | **Why It Matters** | 1902 Arctic steam-whaling journal recording a measles outbreak among Indigenous communities and multi-voyage catch summaries. |
 | **Category** | Maritime Journal |
@@ -27,9 +27,14 @@ A richly illustrated 104-page `keeper unknown` Arctic steam-whaling journal aboa
 
 ## Progress Notes (In Progress)
 
-- **Strong keeper lead from back-page abstracts (`[75]`–`[79]`):** In the same hand as the 1902 *Alexander* journal, the keeper reused the back pages (`scans n82–n86`) to log boat-by-boat whale stamps (`W. Boat`, `Bow Boat`, `S. Boat`) and daily catch coordinates for the New Bedford whaling brig ***Daisy*** across **1909–1911** (*Oct. 1909 – April 1911*).
-- **Primary candidate:** **Capt. George W. Smith**, who commanded the brig *Daisy* on her exact fourth voyage (Sept. 29, 1909 – Sept. 4, 1911; official logbook in PPL Nicholson Whaling Collection `Wh D134 1909L`).
-- **Remaining gap to `SOLVED`:** Obtain direct primary-source verification confirming George W. Smith's service aboard the steamer *Alexander* in 1902 (San Francisco customs crew manifest / *San Francisco Call* officer list) or a side-by-side handwriting comparison against `Wh D134 1909L`.
+See [RESEARCH.md](./RESEARCH.md) for the complete primary-source audit of `KWM-639` (`n1`, `n4`, `n6`–`n7`, `n82`–`n92`) and external archival cross-references.
+
+- **Title-page note (`n4`) eliminates Capt. James A. Tilton:** A later family/donor note states: *"Last 2 Voyages to Artic Ocean after Bow Head Whales was made on The Alexander with Captain Tilton. Came out 'High Hook' with most whales captured by any whaler during these 2 trips."*
+- **Strong multi-source convergence on Capt. George W. Smith (b. ca. 1856, Dartmouth, MA):**
+  1. **Brig *Daisy* (1909–1911) boat-by-boat catch ledger (`n82`–`n86`):** Same hand logs `W. Boat`, `Bow Boat`, `S. Boat`, and master catch coordinates (Oct. 17, 1909 – April 6, 1911), matching **Capt. George W. Smith's** exact fourth voyage commanding *Daisy* (Sept. 29, 1909 – Sept. 4, 1911; PPL `Wh D134 1909L`).
+  2. **Post-1911 reference to his successor (`n91`):** Same hand notes `Alice Knowles 1911 Dec 5th to Feb 29` and **`Reed in Daisy`** — referring in the third person to Capt. **Edwin J. Reed**, who took over *Daisy* immediately after Smith's Sept. 1911 return.
+  3. **Career & provenance match in NBWM archives:** Back-page whaling-ground compendium (`n84`, `n87`–`n90`, labeled `(where whales have been caught)`) includes **`Ohio Capt. Ellis`** (`n89`), matching Smith's documented NBWM service on *Swallow* (Capt. Thomas L. Ellis), *Ohio 2nd* (1878–1881), *Lancer* (1882–1886), and Arctic steam whaler *Belvedere*. Smith's estate (NBWM `2015.40`, Gift of the Siddall Family) contains Inuit walrus tusks and Arctic furs, and his *Daisy* Cape Town souvenir portrait (`KWM O-458`) shares Kendall Whaling Museum (`KWM`) provenance with `KWM 639`.
+- **Remaining gap to `SOLVED`:** Verify George W. Smith on the 1902 *Alexander* crew list (NBWM `ODHS 0141 A` or San Francisco Customs) or perform a direct handwriting match against his attributed *Lancer* (1886) or *Daisy* (`Wh D134 1909L`) logbooks.
 
 ## Verification Standard
 
