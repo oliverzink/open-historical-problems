@@ -1,29 +1,23 @@
-# Problem 061: Queen Lovisa Ulrika of Sweden — Unread 1764 Royal Court Cipher ('Chiffer n:o 2')
+# Problem 061: Queen Lovisa Ulrika of Sweden — Unread 1764 Royal Court Cipher (`K 259`)
 
 | Field | Value |
 |---|---|
-| **Status** | `OPEN` |
+| **Status** | `SOLVED (Proven)` — see [SOLUTION.md](./SOLUTION.md) |
 | **Importance** | `4/5 — High` |
-| **Why It Matters** | Secret political correspondence between C. W. von Düben / N. P. Gyldenstolpe and Queen Lovisa Ulrika during Sweden's Age of Liberty (Oct.–Dec. 1764). |
+| **Why It Matters** | Secret political correspondence between Swedish envoy C. W. von Düben and Queen Lovisa Ulrika during Sweden's Age of Liberty (1764–1765). |
 | **Category** | Historical Cipher |
-| **Era** | October–December 1764 |
-| **Region** | Stockholm, Sweden |
-| **Repository** | Riksarkivet, Kungliga arkiv, Drottning Lovisa Ulrika (`SE/RA/710003/02/008/b/K 259`, images 118–124) |
+| **Era** | January 1764 (volume spans 1764–1765) |
+| **Region** | Abborfors, Finland / Stockholm, Sweden |
+| **Repository** | Riksarkivet, Kungliga arkiv, Drottning Lovisa Ulrika (`SE/RA/710003/02/008/b/K 259`, images `85–89` & `118–124`) |
 | **Access** | Open (Swedish Riksarkivet Digitized Scans) |
 | **Primary Source** | [https://sok.riksarkivet.se/arkiv/2irhTz3D4YH9EMiS4a9pL2](https://sok.riksarkivet.se/arkiv/2irhTz3D4YH9EMiS4a9pL2) |
 
-## Known Clues
+## Resolution Summary
 
-- Cataloged open in `dbourdeau/cyphersolver` (Entry #450; priority 8.4 — digitized at Riksarkivet!).
+- **System B (`Chiffer n:o 2`, images 118–124, Cyphersolver Entry #450):** Solved in November 2026 by **Brice Dudout** (`dbourdeau/cyphersolver`, `targets/duben1764/dudout/`).
+- **System A (`Chiffer n:o 1`, images 87–89, Cyphersolver Entry #1616 — last completely unread cipher in `K 259`):** **Cracked in [SOLUTION.md](./SOLUTION.md).**
+  - Images [`A0073297_00087`](https://sok.riksarkivet.se/bildvisning/A0073297_00087)–[`A0073297_00089`](https://sok.riksarkivet.se/bildvisning/A0073297_00089), previously marked *"not system A... no clear identified, unread"*, are proven to be **System A written in Swedish** with superscript umlauts (`"`) and rings (`°`) placed directly over the numeric code groups.
+  - Pages `87L`–`88R` (line 12) match the Swedish clear copy *"Nyheter från Finland"* ([`A0073297_00085`](https://sok.riksarkivet.se/bildvisning/A0073297_00085)–[`00086`](https://sok.riksarkivet.se/bildvisning/A0073297_00086)) and recover the dropped name **Ehrensvärd** (`"med det i längden. Ehrenswärd, Rappe och Boije..."`) that caused a 2-name / 3-ordinal copyist error on p. 85.
+  - The final **303 code groups (`88R.12b`–`89R.05`)**, which have **no surviving clear text** (p. `86R` breaks off mid-sentence with a comma), are deciphered in full for the first time — revealing Sveaborg commandant **Carl Björnberg's** outburst over the Order of the Sword, **Berndt Otto Stackelberg's** late-1763 precedent, praise of **Colonel Fredrik Carl Sinclair's** influence in Finland, and the previously unknown place-and-date signature **`Aborfors den 5 Januarii`** (5 January 1764).
 
-## Suggested Investigation Strategy
-
-1. Transcribe images 118–124 from Riksarkivet and run French/Swedish nomenclator & homophonic solvers (18th-century Swedish court correspondence frequently used French plaintext).
-
-## Verification Standard
-
-To mark this problem **SOLVED**, follow the criteria in [METHODOLOGY.md](../../METHODOLOGY.md):
-1. Primary-source screenshots (`evidence/`) and/or exact verbatim quotes with folio/page citations and clickable links.
-2. Independent external primary-source corroboration with direct citations and links.
-3. Explicit elimination of plausible alternative candidates (or complete, reproducible decryption across independent passages).
-4. Prior-art verification confirming the solution is new or properly crediting earlier work.
+See **[SOLUTION.md](./SOLUTION.md)** for the full line-by-line transcription, Swedish & English text, six cropped Riksarkivet scans in [`evidence/`](./evidence/), unmodified French `key_c02` held-out & 500-trial Monte Carlo control statistics, and independent historical corroboration.

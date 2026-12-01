@@ -1,6 +1,6 @@
 # Open Historical Problems — Master Index
 
-**106 problems** (3200 BCE – 1990 CE) &nbsp;·&nbsp; **[12 Solved](#solved-problems-12)** &nbsp;·&nbsp; **[6 In Progress](#in-progress--partially-narrowed-6)** &nbsp;·&nbsp; **[27 Classic Grand Challenges](#classic-grand-challenges-27)** &nbsp;·&nbsp; **[56 Open Archival Problems](#open-archival-problems--digitized--tractable-56)** &nbsp;·&nbsp; **[5 Browser / Gated](#open-archival-problems--browser--gated-access-5)**
+**106 problems** (3200 BCE – 1990 CE) &nbsp;·&nbsp; **[13 Solved](#solved-problems-13)** &nbsp;·&nbsp; **[6 In Progress](#in-progress--partially-narrowed-6)** &nbsp;·&nbsp; **[27 Classic Grand Challenges](#classic-grand-challenges-27)** &nbsp;·&nbsp; **[55 Open Archival Problems](#open-archival-problems--digitized--tractable-55)** &nbsp;·&nbsp; **[5 Browser / Gated](#open-archival-problems--browser--gated-access-5)**
 
 Every problem is ranked by **Historical Importance / Impact** (`5/5` highest):
 - **`5/5 — Major`**: Undeciphered ancient scripts, royal/national diplomacy, major turning points, or famous unsolved historical identities.
@@ -11,7 +11,7 @@ Every problem is ranked by **Historical Importance / Impact** (`5/5` highest):
 ## By Category
 
 - **Maritime Journal** — 21 total (3 solved, 18 open/in progress)
-- **Historical Cipher** — 19 total (0 solved, 19 open/in progress)
+- **Historical Cipher** — 19 total (1 solved, 18 open/in progress)
 - **Personal Diary** — 18 total (5 solved, 13 open/in progress)
 - **Undeciphered Script** — 10 total (0 solved, 10 open/in progress)
 - **Authorship / Attribution** — 9 total (0 solved, 9 open/in progress)
@@ -59,7 +59,7 @@ Iconic open problems in world history, epigraphy, authorship, and historical cry
 
 ---
 
-## Open Archival Problems — Digitized & Tractable (56)
+## Open Archival Problems — Digitized & Tractable (55)
 
 Digitized manuscripts, diaries, sketchbooks, ledgers, letters, ship logs, and archival ciphers lacking public attribution or decipherment—ordered from highest to lowest historical impact.
 
@@ -80,7 +80,6 @@ Digitized manuscripts, diaries, sketchbooks, ledgers, letters, ship logs, and ar
 | `4/5 — High` | `039` | [Captured Vietnam War Handwritten & Illustrated Medical Books (Untranslated, Unknown Authors)](./problems/039-vietnam-war-captured-medical-books/README.md) | Ledger / Notebook | c. 1965–1973 (Vietnam War) | Two untranslated PAVN/NLF field medical notebooks captured during the Vietnam War, one handwritten and one typewritten with hand-drawn anatomical/field illustrations. | `OPEN` |
 | `4/5 — High` | `059` | [Bernardo Rucellai's Four Bare Sign-Cipher Letters from Milan (July–Sept. 1482)](./problems/059-bernardo-rucellai-1482-milan-sign-cipher/README.md) | Historical Cipher | July 3 – September 4, 1482 | Four unread diplomatic cipher letters sent from Milan by Florentine humanist and ambassador Bernardo Rucellai during the War of Ferrara, with three glossed sibling letters nearby. | `OPEN` |
 | `4/5 — High` | `060` | [Cardinal Giulio de' Medici (Future Pope Clement VII) — Two Unread Cipher Letters (1520–1521)](./problems/060-cardinal-giulio-de-medici-1521-cipher/README.md) | Historical Cipher | May 1520 / May 1521 | Two letters written wholly in cipher by Cardinal Giulio de' Medici (elected Pope Clement VII in 1523) to Galeotto de' Medici in Rome. | `OPEN` |
-| `4/5 — High` | `061` | [Queen Lovisa Ulrika of Sweden — Unread 1764 Royal Court Cipher ('Chiffer n:o 2')](./problems/061-queen-lovisa-ulrika-1764-swedish-cipher/README.md) | Historical Cipher | October–December 1764 | Secret political correspondence between C. W. von Düben / N. P. Gyldenstolpe and Queen Lovisa Ulrika during Sweden's Age of Liberty (Oct.–Dec. 1764). | `OPEN` |
 | `4/5 — High` | `062` | [President Porfirio Díaz to Gen. Bernardo Reyes — ~45 Unread Mexican Cipher Telegrams (1885–1909)](./problems/062-porfirio-diaz-bernardo-reyes-1885-1909-ciphers/README.md) | Historical Cipher | 1885–1909 | Roughly 45 Porfiriato-era encrypted telegrams between Mexican President Porfirio Díaz and northern strongman Gen. Bernardo Reyes still marked 'sin descifrar'. | `OPEN` |
 | `4/5 — High` | `063` | [Mexican Revolution: Unread 1911 Maderista Junta Cipher Telegrams at El Paso](./problems/063-maderista-junta-el-paso-1911-cipher-telegrams/README.md) | Historical Cipher | March–May 1911 (and 1914) | Highest-priority open entry (9.0) in the Cyphersolver catalogue: encrypted revolutionary telegrams sent from the Maderista junta at El Paso during the decisive March–May 1911 campaign. | `OPEN` |
 | `4/5 — High` | `064` | [Leticia War (Colombia–Peru): Unread 1932 Numeric Cipher Telegram No. 143](./problems/064-leticia-war-1932-amazonas-cipher-telegram/README.md) | Historical Cipher | August–September 1932 | Numeric cipher telegram from the outbreak of the Colombia–Peru Leticia War (Aug.–Sept. 1932) in Gen. Amadeo Rodríguez Vergara's papers. | `OPEN` |
@@ -151,13 +150,14 @@ Digitized online behind institutional anti-bot challenges or interactive viewers
 
 ---
 
-## Solved Problems (12)
+## Solved Problems (13)
 
 Each solved problem includes primary-source manuscript or archival-transcript scans, verbatim quotes, external record links, and explicit candidate elimination in its `SOLUTION.md`.
 
 | Importance | ID | Problem | Category | Era | Why It Matters | Status |
 |---|---|---|---|---|---|---|
 | `5/5 — Major` | `032` | [West Indies Travel Diary of an Unidentified British Young Woman (Feb.–Apr. 1885)](./problems/032-west-indies-1885-travel-diary/README.md) ([Proof](./problems/032-west-indies-1885-travel-diary/SOLUTION.md)) | Personal Diary | February 2 – April 10, 1885 | Misattributed diary of Countess of Cranbrook chronicling Viscount Cranbrook's 1885 West Indies tour, Porus railway opening, and Marianne North. | `SOLVED (Proven)` |
+| `4/5 — High` | `061` | [Queen Lovisa Ulrika of Sweden — Unread 1764 Royal Court Cipher (`K 259`, Images 87–89)](./problems/061-queen-lovisa-ulrika-1764-swedish-cipher/README.md) ([Proof](./problems/061-queen-lovisa-ulrika-1764-swedish-cipher/SOLUTION.md)) | Historical Cipher | January 5, 1764 | Cracked the final unread cipher in Riksarkivet `K 259` (`87–89`, Entry #1616) as **Swedish System A (`Chiffer n:o 1`)** with superscript umlauts/rings; recovers the dropped name **Ehrensvärd** on p. 85 and deciphers all 303 lost groups (`88R–89R`) — revealing Sveaborg commandant **Carl Björnberg's** outburst, **Berndt Otto Stackelberg's** late-1763 Order of the Sword precedent, **Colonel Fredrik Carl Sinclair's** influence, and the place-and-date **`Aborfors den 5 Januarii`** (C. W. von Düben en route to St. Petersburg; `Chiffer n:o 2` credited to Brice Dudout, Nov. 2026). | `SOLVED (Proven)` |
 | `4/5 — High` | `101` | [Edward Jenner's 1815 & 1821 Letters to Unidentified Recipients (Duke Rubenstein Library)](./problems/101-edward-jenner-1815-1821-duke-letters/README.md) ([Proof](./problems/101-edward-jenner-1815-1821-duke-letters/SOLUTION.md)) | Correspondence | Jan. 10, 1815 & Mar. 26, 1821 | Proven via enclosed Physician Extraordinary oath & Berkeley tithings: March 26, 1821 (`"My Lord"`) to **Francis Ingram-Seymour-Conway, 2nd Marquess of Hertford** (Lord Chamberlain), and Jan. 10, 1815 (`"My dear Doctor"` / `"dear William"`) to Jenner's nephew & Gloucestershire J.P. **Rev. William Davies, D.D.** | `SOLVED (Proven)` |
 | `4/5 — High` | `102` | [Benjamin Rush's 1778 York Hospital-Feud Letter & 1812 Madrid Academy Letter](./problems/102-benjamin-rush-1778-1812-duke-letters/README.md) ([Proof](./problems/102-benjamin-rush-1778-1812-duke-letters/SOLUTION.md)) | Correspondence | Jan. 27–29, 1778 & Aug. 11, 1812 | Aug. 11, 1812 Madrid Academy letter proven as **Dr. Samuel Latham Mitchill** (co-elected Oct. 24, 1805; incoming letter Aug. 4, 1812 in `LCP MSS00134`); `"autumn 1777"` letter redated to **Jan. 27–29, 1778 at York, PA** (Witherspoon hospital hearing & stolen French packet) to **Julia Stockton Rush**. | `SOLVED (High Confidence)` |
 | `4/5 — High` | `100` | [Anonymous North India Illustrated Diary (May 1, 1861 – March 29, 1865)](./problems/100-north-india-1861-1865-illustrated-diary/README.md) ([Proof](./problems/100-north-india-1861-1865-illustrated-diary/SOLUTION.md)) | Personal Diary | May 1, 1861 – March 29, 1865 | Four-year post-1857 Punjab & Kashmir diary proven as **Matilda Theresa (Hornby) Madden** (daughter of Liverpool Mayor Hugh Hornby of Sandown Hall) and **Maj.-Gen. Samuel Alexander Madden, C.B.** (51st Light Infantry) via 1861 Army List roster, Liverpool mail, Hornby siblings, and `"A's birthday 40 today"` (July 5, 1864). | `SOLVED (Proven)` |
