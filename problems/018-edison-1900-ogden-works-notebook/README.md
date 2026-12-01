@@ -20,6 +20,7 @@ A 93-page laboratory notebook from the Thomas A. Edison Papers (`CJ071`, May–S
 
 - Exact facility (**Edison Ogden iron-ore milling plant**, Ogdensburg/Sparta, NJ) and exact window (**May–September 1900**, the final year of the Ogden plant's operation!).
 - Small, finite roster of Edison Ogden engineers/superintendents in 1900 (e.g., Walter S. Mallory, John W. Aylsworth, Jonas Aylsworth, Fred Ott, Charles Batchelor, Henry E. Crilly, W. H. Mason).
+- **Direct scan audit (20 sampled pages, `p0`–`p92`):** Pure single-hand tabular stoppage-minutes ledger (`No 1 Jackshaft`, `Corliss Engine`, `Elevator 2`, `Mill #1`, `#2 Dryer`, `Miscellaneous`, `Little McEng`, `95 Conveyor`) with Edison's penciled marginal questions (*"New cylinder should fix this"*, *"Why cant oil pipe be connected back to sump"*). No internal signature or initials appear in the sampled pages, so attribution rests on direct handwriting matching against attributed 1899–1900 Ogden notebooks (`taepnotebook-*` / `edisondigital.rutgers.edu`).
 - **Direct IIIF Scan (Page 1):** `https://iiif.archive.org/iiif/taepnotebook-CJ071$1/full/1200,/0/default.jpg`
 
 ## Suggested Investigation Strategy

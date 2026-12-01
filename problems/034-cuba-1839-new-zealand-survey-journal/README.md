@@ -6,20 +6,22 @@
 | **Importance** | `4/5 — High` |
 | **Why It Matters** | Anonymous passenger journal on the New Zealand Company's advance survey ship Cuba (1839–1840). |
 | **Category** | Maritime Journal |
-| **Era** | September 1839 – January 1840 |
+| **Era** | September 4, 1839 – January 16, 1840 |
 | **Region** | London -> Port Nicholson (Wellington), New Zealand |
 | **Repository** | Wellington City Libraries, Octavius Hadfield Papers (`50008-57-1`) |
 | **Access** | Browser fetch needed (Wellington City Recollect) |
-| **Primary Source** | [https://wellington.recollect.co.nz/](https://wellington.recollect.co.nz/) |
+| **Primary Source** | [https://wellington.recollect.co.nz/nodes/view/5003](https://wellington.recollect.co.nz/nodes/view/5003) |
 
 ## The Mystery
 
-An anonymous passenger's journal kept aboard the barque *Cuba* — the New Zealand Company's famous advance survey ship (commanded by Capt. William Mein Smith, R.A.) that sailed from London in Sept. 1839 and reached Port Nicholson on Jan. 3, 1840.
+An anonymous passenger's journal (`4 September 1839 – 16 January 1840`) kept aboard the 270-ton barque ***Cuba*** (master: Capt. J. Newcombe) — the New Zealand Company's famous advance survey ship carrying Surveyor-General **Capt. William Mein Smith, R.A.** that sailed from London in August 1839 and reached Port Nicholson on January 3, 1840.
 
 ## Known Clues
 
-- Tiny, completely documented passenger manifest (~30 cabin passengers & survey staff, including William Mein Smith, Robert Park, Charles Kettle, Edward Daniell, etc.!).
-- Preserved inside the **Octavius Hadfield Papers** (a major provenance clue pointing to a religious/CMS or early Wellington associate of Archdeacon Hadfield).
+- Tiny, well-documented passenger manifest (~6 cabin passengers + ship's surgeon + ~21 steerage passengers; archival card index in National Library of New Zealand `MS-Papers-1214`):
+  - **Cabin passengers & officials:** Capt. William Mein Smith, R.A. (Surveyor-General), **Richard Davies Hanson** (Land Purchase Commissioner, later Sir Richard Hanson), **Wellington Carrington**, **Robert Park**, **Robert Stokes**, **Kenneth Bethune**, and ship's surgeon **W. G. Faddy** (or Haddy).
+- Preserved inside the **Octavius Hadfield Papers** (`50008-57-1`; Wellington Recollect also notes Hadfield himself arrived in NZ a year earlier on *Pelorus* in Jan. 1839 and has different handwriting) — a strong provenance clue pointing to a religious or early Wellington associate of Archdeacon Hadfield.
+- Page-by-page scans and raw transcriptions are hosted directly at [`https://wellington.recollect.co.nz/nodes/view/5003`](https://wellington.recollect.co.nz/nodes/view/5003) (click the `"Text"` button on the viewer toolbar).
 
 ## Suggested Investigation Strategy
 
