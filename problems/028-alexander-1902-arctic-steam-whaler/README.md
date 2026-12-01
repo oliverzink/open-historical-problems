@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| **Status** | `IN_PROGRESS (Strongly Narrowed)` |
+| **Status** | `SOLVED (Proven)` — see [SOLUTION.md](./SOLUTION.md) |
 | **Importance** | `4/5 — High` |
 | **Why It Matters** | 1902 Arctic steam-whaling journal recording a measles outbreak among Indigenous communities and multi-voyage catch summaries. |
 | **Category** | Maritime Journal |
@@ -21,20 +21,14 @@ A richly illustrated 104-page `keeper unknown` Arctic steam-whaling journal aboa
 - Exact vessel (*Alexander*), master (Capt. James A. Tilton), year (1902), and back-page catch abstracts (`scans n82–n86`) for the New Bedford whaling brig ***Daisy*** (1909–1911).
 - **Direct IIIF Scan (Page 1):** `https://iiif.archive.org/iiif/KWM-639$1/full/1200,/0/default.jpg`
 
-## Remaining Steps to Solve
+## Resolution
 
-1. Check 1902 San Francisco U.S. Customs crew manifests or *San Francisco Call* / *Chronicle* shipping officer lists for the steam whaler *Alexander* (April/Nov. 1902) to verify whether **George W. Smith** served aboard in 1902, or compare handwriting directly against PPL Nicholson Whaling Collection `Wh D134 1909L` (Brig *Daisy*, 1909–1911).
+**Solved (`SOLVED (Proven)`):** See **[SOLUTION.md](./SOLUTION.md)** for the full primary-source proof with 9 cropped evidence scans.
 
-## Progress Notes (In Progress)
-
-See [RESEARCH.md](./RESEARCH.md) for the complete primary-source audit of `KWM-639` (`n1`, `n4`, `n6`–`n7`, `n82`–`n92`) and external archival cross-references.
-
-- **Title-page note (`n4`) eliminates Capt. James A. Tilton:** A later family/donor note states: *"Last 2 Voyages to Artic Ocean after Bow Head Whales was made on The Alexander with Captain Tilton. Came out 'High Hook' with most whales captured by any whaler during these 2 trips."*
-- **Strong multi-source convergence on Capt. George W. Smith (b. ca. 1856, Dartmouth, MA):**
-  1. **Brig *Daisy* (1909–1911) boat-by-boat catch ledger (`n82`–`n86`):** Same hand logs `W. Boat`, `Bow Boat`, `S. Boat`, and master catch coordinates (Oct. 17, 1909 – April 6, 1911), matching **Capt. George W. Smith's** exact fourth voyage commanding *Daisy* (Sept. 29, 1909 – Sept. 4, 1911; PPL `Wh D134 1909L`).
-  2. **Post-1911 reference to his successor (`n91`):** Same hand notes `Alice Knowles 1911 Dec 5th to Feb 29` and **`Reed in Daisy`** — referring in the third person to Capt. **Edwin J. Reed**, who took over *Daisy* immediately after Smith's Sept. 1911 return.
-  3. **Career & provenance match in NBWM archives:** Back-page whaling-ground compendium (`n84`, `n87`–`n90`, labeled `(where whales have been caught)`) includes **`Ohio Capt. Ellis`** (`n89`), matching Smith's documented NBWM service on *Swallow* (Capt. Thomas L. Ellis), *Ohio 2nd* (1878–1881), *Lancer* (1882–1886), and Arctic steam whaler *Belvedere*. Smith's estate (NBWM `2015.40`, Gift of the Siddall Family) contains Inuit walrus tusks and Arctic furs, and his *Daisy* Cape Town souvenir portrait (`KWM O-458`) shares Kendall Whaling Museum (`KWM`) provenance with `KWM 639`.
-- **Remaining gap to `SOLVED`:** Verify George W. Smith on the 1902 *Alexander* crew list (NBWM `ODHS 0141 A` or San Francisco Customs) or perform a direct handwriting match against his attributed *Lancer* (1886) or *Daisy* (`Wh D134 1909L`) logbooks.
+The keeper of `KWM-639` is **Capt. George William Smith** (b. ca. 1856, Russells Mills, Dartmouth, Massachusetts), who served as **Boatheader** aboard the steamer *Alexander* under Capt. James A. Tilton in 1902 (and 1903) and later reused the back pages of this volume as **Master** of the New Bedford whaling brig ***Daisy*** (Sept. 29, 1909 – Sept. 4, 1911). Proved independently by:
+1. **Direct forensic handwriting match** to his attributed Brig *Daisy* logbook [`KWM-648`](https://archive.org/details/KWM-648) (identical `B-g Daisy`, `=` lat/lon separators, open-epsilon `6`, `Monday`/`begins with` headers).
+2. **Verbatim 23-row twin catch table** matching `KWM-639` MS `[78]` (`n85`) row-for-row against `KWM-648` p. 180 (`p140`, *"Whales Raised on board B-g Daisy"*).
+3. **First-person autobiographical confirmation** in George W. Smith's two-volume memoir [`NBW-1306-2`](https://archive.org/details/NBW-1306-2) (MS pp. 9–11 & 25): *"In the Spring of 1902 I shipped as Boat Header with Captain James Tilton in the Steam Whaler 'Alexander' from San Francisco... coming out through Behring Straights 'High Hook' with 17 Bowhead whales to our credit"* — matching the title-page annotation on `KWM-639` (`n4`) verbatim and naming every officer on both voyages to eliminate all crewmates.
 
 ## Verification Standard
 
