@@ -1,6 +1,6 @@
 # Problem 103: Elizabeth Gurney Fry Letter to an Unidentified Quaker Acquaintance (Sept. 23, 1841)
 
-- **Status:** `OPEN (Gated - Browser Needed)`
+- **Status:** `SOLVED (Proven)` — see [SOLUTION.md](./SOLUTION.md)
 - **Impact:** `3/5 — Notable`
 - **Category:** Correspondence
 
