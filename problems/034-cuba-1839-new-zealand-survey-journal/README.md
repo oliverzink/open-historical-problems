@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| **Status** | `OPEN (Gated - Browser Needed)` |
+| **Status** | `SOLVED (High Confidence)` — see [SOLUTION.md](./SOLUTION.md) |
 | **Importance** | `4/5 — High` |
 | **Why It Matters** | Anonymous passenger journal on the New Zealand Company's advance survey ship Cuba (1839–1840). |
 | **Category** | Maritime Journal |
